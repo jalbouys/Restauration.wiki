@@ -1,0 +1,1 @@
+Chaque table a une champ numéro de table. Pour savoir si elle est réservée ou non on stockera ce numéro dans une class réservation qui prendra en compte la table qui est réservé et le nombre de personne qui ont réservés la table, si la table est jumelée.
